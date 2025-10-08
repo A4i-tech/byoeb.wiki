@@ -2,7 +2,9 @@ Asha Saheli chat app runs a streamable-http MCP server on `/mcp`. MCP clients li
 
 > [!IMPORTANT]
 > When connecting to the MCP server, it is mandatory to specify a phone number in query param.<br/>
-> `http://127.0.0.1:5000/mcp?phone_number=91xxxxxxxxxx`
+> ```url
+> http://127.0.0.1:5000/mcp?phone_number=91xxxxxxxxxx
+> ```
 
 ## Connecting to Asha Saheli using Claude Desktop
 MCP clients like Claude Desktop let you specify a URL to MCP servers to fetch tools from. Claude's models then intelligently hands over relevant tasks to Asha Saheli. Download Claude Desktop → https://claude.ai/download and follow the steps below to configure Asha Saheli:
