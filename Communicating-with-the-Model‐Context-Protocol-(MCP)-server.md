@@ -1,17 +1,17 @@
 Asha Saheli chat app runs a streamable-http MCP server on `/mcp`. MCP clients like Claude Desktop can retrieve Asha Saheli bot's capabilities (in the form of tools) and thereby communicate seamlessly through chat messages than by invoking the REST endpoints.
 
 > [!IMPORTANT]
-> When connecting to the MCP server, it is mandatory to specify a phone number as a query param.<br/>
+> When connecting to the MCP server, it is mandatory to specify a phone number in query param.<br/>
 > `http://127.0.0.1:5000/mcp?phone_number=91xxxxxxxxxx`
 
 ## Connecting to Asha Saheli using Claude Desktop
 MCP clients like Claude Desktop let you specify a URL to MCP servers to fetch tools from. Claude's models then intelligently hands over relevant tasks to Asha Saheli. Download Claude Desktop → https://claude.ai/download and follow the steps below to configure Asha Saheli:
 1. Click the burger icon and head over to File → Settings
 
-   <img width="408" height="196" alt="image" src="https://github.com/user-attachments/assets/2af56d3b-4372-4559-9253-b6bad6627086" />
+   <img alt="Burger → File → Settings" src="https://github.com/user-attachments/assets/2af56d3b-4372-4559-9253-b6bad6627086" />
 2. Under the **Developer** tab, select **Edit Config**. This will open the file explorer.
 
-   <img width="946" height="659" alt="image" src="https://github.com/user-attachments/assets/59987e91-7d99-499f-8df7-ab7f26841071" />
+   <img alt="image" src="https://github.com/user-attachments/assets/59987e91-7d99-499f-8df7-ab7f26841071" />
 
 3. Edit the `claude_desktop_config.json` file in the folder as follows, replacing the phone number field accordingly:
    ```json
@@ -29,7 +29,7 @@ MCP clients like Claude Desktop let you specify a URL to MCP servers to fetch to
    ```
 4. Save the file. Quit Claude Desktop completely, then relaunch it.
 
-   <img width="164" height="106" alt="image" src="https://github.com/user-attachments/assets/022de039-9c46-4795-a68a-8837845c2735" />
+   <img alt="Claude Desktop runs in background" src="https://github.com/user-attachments/assets/022de039-9c46-4795-a68a-8837845c2735" />
 
 5. You should now see **asha-saheli** listed under 'Search and tools' section.
 
@@ -46,4 +46,4 @@ Request to register             |  Follow up response
 ## Conversating with Asha Saheli
 Asha Saheli is trained to answer questions relevant to Indian Community Health Workers. Ask your MCP client a question such as "What is antara injection?". It should invoke the "Asha chat" tool and relay you the response.
 
-<img alt="image" src="https://github.com/user-attachments/assets/c86356c1-1970-4371-b617-742b2c709187" />
+<img alt="Asha Saheli responding to user question 'What is Antara Injection?'" src="https://github.com/user-attachments/assets/c86356c1-1970-4371-b617-742b2c709187" />
