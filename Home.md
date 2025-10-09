@@ -72,7 +72,7 @@ A1: It is designed for **ASHAs and community health workers** under India’s Na
 A2: Topics include **maternal care**, **infant health**, **vaccinations**, **nutrition**, **family planning**, and **rural health procedures**.
 
 **Q3: Which languages does the bot support?**  
-A3: Currently supports **Hindi, Marathi, Telugu**, and other Indian languages. More languages can be added easily.
+A3: Currently supports **Hindi, Marathi, Kannada and English**.
 
 **Q4: What if the bot doesn’t understand my question?**  
 A4: Complex queries are **escalated to a human health expert (ANM)** for review and follow-up.
