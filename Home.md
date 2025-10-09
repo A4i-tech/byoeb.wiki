@@ -1,59 +1,84 @@
-## How to Use
+# How to Use Asha Saheli Bot
 
-### Step-by-Step Instructions
+## Step-by-Step Instructions
 
-1. **Start the Conversation**
-	- Submit your first message with the keyword `onboard-asha` to begin the onboarding process.
+### 1. Start the Conversation
+Type **`onboard-asha`** as your first message to begin the onboarding process.
 
-2. **Choose Your Language**
-	- After onboarding, you will be prompted to select your preferred language from the available options.
+### 2. Choose Your Language
+After onboarding, select your preferred language from the available options.
 
-3. **Select Your Role**
-	- Next, choose between the roles: ASHA or ANM.
+### 3. Select Your Role
+Choose between:
+- **ASHA** – Community Health Worker  
+- **ANM** – Auxiliary Nurse Midwife  
 
-4. **If you choose ASHA:**
-	- You can ask questions using either text or audio input.
-	- The bot will respond with answers or escalate complex queries to an ANM if needed.
+### 4. If You Choose **ASHA**
+- You can ask questions using **text or voice (audio)**.  
+- The bot will respond with answers or **escalate complex queries to an ANM** if needed.
 
-5. **If you choose ANM:**
-	- You will receive escalated or unanswered questions from ASHA workers.
-	- You can reply to these questions; your response will be sent back to the ASHA workers as the correct answer.
+### 5. If You Choose **ANM**
+- You’ll receive **escalated or unanswered questions** from ASHA workers.  
+- You can reply to these questions, and your responses will be sent back to the ASHA workers as verified answers.
 
-### Tips and Best Practices
-- Ensure you have a stable internet connection for the best experience.
-- Use clear and concise language when asking questions.
-- For audio input, speak clearly and in a quiet environment if possible.
+---
 
-## Offline support capabilities
+## Tips and Best Practices
+- Ensure you have a **stable internet connection** for smooth performance.  
+- Use **simple and clear language** when asking questions.  
+- For **audio messages**, speak clearly in a quiet space.   
 
-- Currently, there are no offline capabilities.
-- Messages can be sent while in offline mode, but they will only be responded to when an internet connection is available.
+### Message Status Indicators
+You can track your message status using the **tick marks**:
 
+| Symbol | Meaning |
+|--------|----------|
+| 🕓 **Clock icon** | Message not sent (no internet connection). |
+| ✅ **One tick** | Message sent but not delivered yet (internet connection may have dropped). |
+| ✅✅ **Two grey ticks** | Message delivered to the Asha Saheli Bot — the bot is processing your message, please wait. |
+| ✅✅ **Two blue ticks** | The bot has responded to your message. |
+
+---
+
+## Offline Support Capabilities
+- The bot currently has **no offline support**.  
+- You can send messages while offline, but they’ll be processed only once you reconnect to the internet.
+
+---
 
 ## Troubleshooting
 
 | Issue | Possible Cause | Solution |
-|-------|---------------|----------|
-| ASHAbot not responding | No internet connection | Check your internet and try again |
+|-------|----------------|-----------|
+| ASHA Bot not responding | No internet connection | Check your connection and try again |
+| Clock icon showing on your message | You are offline | Reconnect to the internet |
+| Only one tick showing | Internet connection dropped after sending the message | Recheck your connection and resend |
+| Two ticks but no reply yet | Bot is processing your message | Wait for the bot to respond |
+| Bot not replying even after internet is restored | Temporary delay in response | Wait for a minute, then re-ask your question |
 
-**Where to get help:**
-- Refer to the FAQs section.
-- Contact support (see Support and Contact Information).
+---
 
-### Frequently Asked Questions (FAQs)
+## Where to Get Help
+- Refer to the **FAQs** section below.  
 
-**Q1: Who can use the Asha Saheli Bot?** <br>
-A1: It is primarily designed for ASHAs and community health workers under India’s National Health Mission (NHM), but can be extended to other rural health programs.
+---
 
-**Q2: What kind of questions can I ask Asha Saheli Bot?**<br>
-A2: You can ask questions related to maternal care, infant health, vaccinations, nutrition, family planning, and rural health procedures.
+## Frequently Asked Questions (FAQs)
 
-**Q3: In which languages does the bot communicate?**<br>
-A3: It supports Hindi, Marathi, Telugu, and other Indian languages. Additional languages can be easily added.
+**Q1: Who can use the Asha Saheli Bot?**  
+A1: It is designed for **ASHAs and community health workers** under India’s National Health Mission (NHM) but can also support other rural health programs.
 
-**Q4: What happens if the bot doesn’t understand my question?**<br>
-A4: If the query is complex or ambiguous, the bot can escalate it to a human health expert for review and follow-up.
+**Q2: What kind of questions can I ask?**  
+A2: Topics include **maternal care**, **infant health**, **vaccinations**, **nutrition**, **family planning**, and **rural health procedures**.
 
-**Q5: What should I do if the ASHAbot is not responding?**<br>
-A5: Check your network connectivity. The ASHAbot will reply once you have a sable internet connection.
+**Q3: Which languages does the bot support?**  
+A3: Currently supports **Hindi, Marathi, Telugu**, and other Indian languages. More languages can be added easily.
 
+**Q4: What if the bot doesn’t understand my question?**  
+A4: Complex queries are **escalated to a human health expert (ANM)** for review and follow-up.
+
+**Q5: What should I do if the bot isn’t responding?**  
+A5:  
+- Check your **internet connection**.  
+- If connected, **wait for a minute and resend your question**.  
+- The bot will respond as soon as it’s back online.  
