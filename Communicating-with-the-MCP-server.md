@@ -50,11 +50,28 @@ Asha Saheli is trained to answer questions relevant to Indian Community Health W
 
 <img alt="Asha Saheli responding to user question 'What is Antara Injection?'" src="https://github.com/user-attachments/assets/c86356c1-1970-4371-b617-742b2c709187" />
 
-
-# Self-hosting the MCP server
-
-> [!IMPORTANT]
-> When connecting to the MCP server, it is mandatory to specify a phone number in query param.<br/>
-> ```url
-> http://127.0.0.1:5000/mcp?phone_number=91xxxxxxxxxx
-> ```
+## Self-hosting the MCP server
+To run an instance of Asha Saheli locally, follow the steps below:
+1. Clone the repository
+   ```sh
+   git clone git@github.com:A4i-tech/byoeb.git -b a4i/main
+   cd byoeb/byoeb-v1/byoeb
+   ```
+2. Install dependencies
+   ```sh
+   pip install poetry
+   poetry install
+   ```
+3. Edit `keys.env` - specify the necessary environment variables
+   ```sh
+    AZURE_STORAGE_CONNECTION_STRING="DefaultEndpointsProtocol=https;AccountName=..."
+    AZURE_VECTOR_STORE_KEY=xxxx
+    MONGO_DB_CONNECTION_STRING="mongodb://127.0.0.1:27017/?directConnection=true&serverSelectionTimeoutMS=2000&appName=mongosh+2.5.8"
+    OPENAI_API_KEY="sk-xxxx"
+    OPENAI_API_VERSION="2023-03-15-preview"
+   ```
+4. Run the chat app instance
+   ```sh
+   poetry run python3 byoeb/chat_app/run.py
+   ```
+5. The MCP server should now be running on `http://127.0.0.1/mcp`.
