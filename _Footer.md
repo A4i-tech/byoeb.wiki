@@ -1,0 +1,1 @@
+<p align="center">Facing issues self hosting Asha Saheli bot? Visit our <a href="https://github.com/A4i-tech/byoeb/wiki/How-to-use-Asha-Saheli-bot#frequently-asked-questions-faqs"><b>FAQs</b></a> section!</p>

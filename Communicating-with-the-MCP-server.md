@@ -5,7 +5,7 @@ A4i-tech hosts a public instance of Asha Saheli MCP server. You may use the conn
 
 _New to MCP servers? Follow the steps [below](#connecting-to-asha-saheli-using-claude-desktop) to begin communicating with Asha Saheli immediately._
 ```sh
-https://khushi-baby-asha-bot-h2byfgceh7fte4ff.swedencentral-01.azurewebsites.net/mcp?phone_number=91xxxxxxxxxx
+http://127.0.0.1:8000/mcp?phone_number=91xxxxxxxxxx
 ```
 
 ## Connecting to Asha Saheli using Claude Desktop
@@ -25,7 +25,7 @@ MCP clients like Claude Desktop let you specify a URL to MCP servers to fetch to
                "command": "npx",
                "args": [
                    "mcp-remote",
-                   "https://khushi-baby-asha-bot-h2byfgceh7fte4ff.swedencentral-01.azurewebsites.net?phone_number=91xxxxxxxxxx"
+                   "http:127.0.0.1:8000/mcp?phone_number=91xxxxxxxxxx"
                ]
            }
        }
