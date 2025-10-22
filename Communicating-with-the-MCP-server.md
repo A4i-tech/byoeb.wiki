@@ -1,19 +1,10 @@
 Asha Saheli chat app runs a streamable-http MCP server on `/mcp`. MCP clients like Claude Desktop can retrieve Asha Saheli bot's capabilities (in the form of tools) and thereby communicate seamlessly through chat messages than by invoking the REST endpoints.
 
 ## Quick start
-A public MCP server instance runs on the URL below. Replace with your phone number.
+A4i-tech hosts a public instance of Asha Saheli MCP server. You may use the connection string below to connect your agents to our MCP server by plugging in your phone number below. New to MCP servers? Follow the steps [below](#connecting-to-asha-saheli-using-claude-desktop) to start communicating with Asha Saheli immediately.
 ```sh
 https://khushi-baby-asha-bot-h2byfgceh7fte4ff.swedencentral-01.azurewebsites.net/mcp?phone_number=91xxxxxxxxxx
 ```
-
-Follow the steps below if you prefer self-hosting Asha Saheli chat app.
-
-
-> [!IMPORTANT]
-> When connecting to the MCP server, it is mandatory to specify a phone number in query param.<br/>
-> ```url
-> http://127.0.0.1:5000/mcp?phone_number=91xxxxxxxxxx
-> ```
 
 ## Connecting to Asha Saheli using Claude Desktop
 MCP clients like Claude Desktop let you specify a URL to MCP servers to fetch tools from. Claude's models then intelligently hands over relevant tasks to Asha Saheli. Download Claude Desktop → https://claude.ai/download and follow the steps below to configure Asha Saheli:
@@ -32,7 +23,7 @@ MCP clients like Claude Desktop let you specify a URL to MCP servers to fetch to
                "command": "npx",
                "args": [
                    "mcp-remote",
-                   "http://127.0.0.1:5000/mcp?phone_number=91xxxxxxxxxx"
+                   "https://khushi-baby-asha-bot-h2byfgceh7fte4ff.swedencentral-01.azurewebsites.net?phone_number=91xxxxxxxxxx"
                ]
            }
        }
@@ -58,3 +49,12 @@ Request to register             |  Follow up response
 Asha Saheli is trained to answer questions relevant to Indian Community Health Workers. Ask your MCP client a question such as "What is antara injection?". It should invoke the "Asha chat" tool and relay you the response.
 
 <img alt="Asha Saheli responding to user question 'What is Antara Injection?'" src="https://github.com/user-attachments/assets/c86356c1-1970-4371-b617-742b2c709187" />
+
+
+# Self-hosting the MCP server
+
+> [!IMPORTANT]
+> When connecting to the MCP server, it is mandatory to specify a phone number in query param.<br/>
+> ```url
+> http://127.0.0.1:5000/mcp?phone_number=91xxxxxxxxxx
+> ```
