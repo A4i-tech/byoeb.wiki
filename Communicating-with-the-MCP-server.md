@@ -3,7 +3,7 @@ Asha Saheli chat app runs a streamable-http MCP server on `/mcp`. MCP clients li
 ## Quick start
 A4i-tech hosts a public instance of Asha Saheli MCP server. You may use the connection string below to connect your agents to our MCP server by plugging in your phone number below.
 
-_New to MCP servers? Follow the steps [below](#connecting-to-asha-saheli-using-claude-desktop) to start communicating with Asha Saheli immediately._
+_New to MCP servers? Follow the steps [below](#connecting-to-asha-saheli-using-claude-desktop) to begin communicating with Asha Saheli immediately._
 ```sh
 https://khushi-baby-asha-bot-h2byfgceh7fte4ff.swedencentral-01.azurewebsites.net/mcp?phone_number=91xxxxxxxxxx
 ```
