@@ -1,5 +1,14 @@
 Asha Saheli chat app runs a streamable-http MCP server on `/mcp`. MCP clients like Claude Desktop can retrieve Asha Saheli bot's capabilities (in the form of tools) and thereby communicate seamlessly through chat messages than by invoking the REST endpoints.
 
+## Quick start
+A public MCP server instance runs on the URL below. Replace with your phone number.
+```sh
+https://khushi-baby-asha-bot-h2byfgceh7fte4ff.swedencentral-01.azurewebsites.net/mcp?phone_number=91xxxxxxxxxx
+```
+
+Follow the steps below if you prefer self-hosting Asha Saheli chat app.
+
+
 > [!IMPORTANT]
 > When connecting to the MCP server, it is mandatory to specify a phone number in query param.<br/>
 > ```url
