@@ -25,7 +25,7 @@ MCP clients like Claude Desktop let you specify a URL to MCP servers to fetch to
                "command": "npx",
                "args": [
                    "mcp-remote",
-                   "http:127.0.0.1:8000/mcp?phone_number=91xxxxxxxxxx"
+                   "http://127.0.0.1:8000/mcp?phone_number=91xxxxxxxxxx"
                ]
            }
        }
@@ -76,4 +76,4 @@ To run an instance of Asha Saheli locally, follow the steps below:
    ```sh
    poetry run python3 byoeb/chat_app/run.py
    ```
-5. The MCP server should now be running on `http://127.0.0.1/mcp`.
+5. The MCP server should now be running on `http://127.0.0.1:8000/mcp`.
